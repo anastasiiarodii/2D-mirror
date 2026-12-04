@@ -43,14 +43,8 @@ preload = () => {
   // images need to be preloaded so that p5 has access to them.
   // the order is important as it affects the stacking of layers.
   // this stack is inspired by https://www.accurat.it/work/ted
-  images = [ 
-    loadImage("rules.png"),
-    loadImage("workspace.png"),
-    loadImage("ted.png"),
-    loadImage("ideas.png"),
-    loadImage("read.png"),
-    loadImage("inbox.png"),
-    loadImage("future.png")
+  images = 
+    loadImage("portrait.png")
   ]
 }
 
