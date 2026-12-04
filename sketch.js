@@ -45,7 +45,6 @@ preload = () => {
   // this stack is inspired by https://www.accurat.it/work/ted
   images = 
     [loadImage("F_PR3_DC1.png")]
-  ]
 }
 
 setup = () => {
