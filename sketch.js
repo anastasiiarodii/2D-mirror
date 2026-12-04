@@ -44,7 +44,7 @@ preload = () => {
   // the order is important as it affects the stacking of layers.
   // this stack is inspired by https://www.accurat.it/work/ted
   images = 
-    loadImage("portrait.png")
+    loadImage("F_PR3_DC1.png")
   ]
 }
 
